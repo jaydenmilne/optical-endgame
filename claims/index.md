@@ -10,8 +10,8 @@ description: Claims we've filed
 These are the claims that we filed on August 24th, 2026. We need to find 
 compelling testimonials for all of these.
 
-ON OCTOBER 28, 2026 THE COPYRIGHT OFFICE GROUPED THEM INTO THE PROPOSED CLASSES
-BELOW AND OPENED THEM FOR PUBLIC COMMENT. IT DECLINED K.
+On October 26, 2026 the Copyright office accepted and grouped the following
+classes.
 
 ## [Class 2: Criticism and Comment]({{ '/claims/class-2/' | relative_url }})
 
@@ -49,7 +49,7 @@ the [Family Entertainment and Copyright Act](https://en.wikipedia.org/wiki/Famil
 entering the public domain again, and we should be able to extract public domain
 content from discs protected by DRM.
 
-## DECLINED
+## Declined by Copyright Office
 
 - [**K - These Exemptions Are Too Narrow**]({{ '/claims/k/' | relative_url }}): In 2006 the Library of Congress for its convenience it should
   only give exemptions to specific _uses_ of DRM circumvention (the above), not particular _classes of work_ - like all DVDs or Blu-rays.

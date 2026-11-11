@@ -8,8 +8,7 @@ description: The process of getting exemptions is broken
 
 # K - The Process Is Broken
 
-THE COPYRIGHT OFFICE DECLINED TO PUT THIS CLAIM FORWARD FOR PUBLIC COMMENT ON
-OCTOBER 28, 2026.
+NOTE: The copyright office didn't accept this claim.
 
 This is a broader, more legal technical complaint about the current 1201 exemption
 process. Initially the Library considered broad exemptions for entire classes

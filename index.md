@@ -46,6 +46,14 @@ permalink: /
   stories to tell.</p>
 </section>
 
+# GET INVOLVED - How can I help?
+
+The best thing you can do is *email me* if any of the above applies to you.
+
+Then, try and recruit your friends! Anyone you can think of, the more the merrier.
+
+[Join our Discord if you want to chat and coordinate](https://discord.gg/NYpUMwfUpM)
+
 # What We Hope To Accomplish
 
 **The goal of this project is not to enable piracy.** It is to allow lawful, 
