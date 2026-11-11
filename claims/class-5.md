@@ -1,11 +1,16 @@
 ---
-title: Filtering Media
+title: "Class 5: Personal Playback"
 parent: Claims
-nav_order: 6
-permalink: /claims/filtering-media/
+nav_order: 4
+permalink: /claims/class-5/
 description: Owners should be allowed to filter media.
+redirect_from:
+  /claims/filtering-media/: claim-h
 ---
-# Summary
+
+# Class 5: Personal Playback
+
+## H - Filtering Media {#claim-h}
 
 Congress passed a whole law in 2005 making it clear that filtering media according to
 the owner's values is not copyright infringement. Unfortunately in 2026 there
@@ -15,6 +20,4 @@ with this functionality.
 Owners should be allowed to bypass DRM if it is the only thing preventing them
 from filtering content - an explicitly legal thing to do.
 
-# Filing Text
-
-{% include claim-text/claim-h.md %}
+{% include filing-text.html claim="h" demote=2 %}

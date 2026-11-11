@@ -1,0 +1,23 @@
+{%- comment -%}
+Shows a claim's filed petition text, collapsed, under its claim heading.
+
+  claim:  the letter in _includes/claim-text/claim-<letter>.md
+  demote: how many levels to push the filed headings down. The filed text
+          starts at a level-one heading, so a claim heading at level two needs
+          demote=2. The filed text goes four levels deep, so stay at 3 or less.
+{%- endcomment -%}
+{%- capture filed -%}
+{% include claim-text/claim-{{ include.claim }}.md %}
+{%- endcapture -%}
+{%- assign deeper = "" -%}
+{%- for level in (1..include.demote) -%}{%- assign deeper = deeper | append: "#" -%}{%- endfor -%}
+{%- assign heading = "
+#" | append: deeper -%}
+<details class="filing-text" markdown="1">
+<summary>Filing Text</summary>
+
+{{ filed | prepend: "
+" | replace: "
+#", heading }}
+
+</details>

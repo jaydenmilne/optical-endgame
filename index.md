@@ -66,3 +66,4 @@ media for decades to come.
 
 For a point by point summary of exactly what we hope to accomplish, see [claims].
 
+[claims]: {{ '/claims/' | relative_url }}
