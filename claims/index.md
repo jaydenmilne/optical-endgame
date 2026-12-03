@@ -13,6 +13,9 @@ compelling testimonials for all of these.
 On October 26, 2026 the Copyright office accepted and grouped the following
 classes.
 
+{: .important }
+[File a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}).
+
 ## [Class 2: Criticism and Comment]({{ '/claims/class-2/' | relative_url }})
 
 - [**J - 4K Fair Use**]({{ '/claims/class-2/' | relative_url }}#claim-j): There is no way to extract bits of copyrighted content from a 4K UHD Blu-ray

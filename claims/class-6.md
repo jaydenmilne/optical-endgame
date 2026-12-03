@@ -10,6 +10,9 @@ redirect_from:
 
 # Class 6: Public Domain Works
 
+{: .important }
+Please email us at [opticalendgame@jayd.ml](mailto:opticalendgame@jayd.ml), or [file a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}).
+
 ## I - Public Domain Works {#claim-i}
 
 Works are finally entering the public domain after years of the clock being stopped.

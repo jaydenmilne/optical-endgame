@@ -10,6 +10,9 @@ redirect_from:
 
 # Class 2: Criticism and Comment
 
+{: .important }
+Please email us at [opticalendgame@jayd.ml](mailto:opticalendgame@jayd.ml), or [file a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}).
+
 ## J - 4K Fair Use {#claim-j}
 
 There are current exemptions to allow DRM to be bypassed for fair use purposes,

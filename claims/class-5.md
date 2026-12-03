@@ -10,6 +10,9 @@ redirect_from:
 
 # Class 5: Personal Playback
 
+{: .important }
+Please email us at [opticalendgame@jayd.ml](mailto:opticalendgame@jayd.ml), or [file a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}).
+
 ## H - Filtering Media {#claim-h}
 
 Congress passed a whole law in 2005 making it clear that filtering media according to

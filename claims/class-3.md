@@ -11,6 +11,9 @@ redirect_from:
 
 # Class 3: Playback on Unsupported Devices
 
+{: .important }
+Please email us at [opticalendgame@jayd.ml](mailto:opticalendgame@jayd.ml), or [file a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}).
+
 ## A - UHD Blu-ray Playback on PC {#claim-a}
 
 Playing 4K UHD Blu-ray discs on PC required specific Intel processors, and was

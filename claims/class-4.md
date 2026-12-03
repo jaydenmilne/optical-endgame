@@ -12,6 +12,9 @@ redirect_from:
 
 # Class 4: Replacement
 
+{: .important }
+Please email us at [opticalendgame@jayd.ml](mailto:opticalendgame@jayd.ml), or [file a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}).
+
 ## 4(a): Preservation
 
 ### C - Damaged Disc Replacement {#claim-c}

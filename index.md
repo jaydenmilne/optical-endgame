@@ -27,20 +27,22 @@ permalink: /
 
   <ul>
     <li>Did you ever <b>play Ultra High Definition (UHD) 4K Blu-rays on PC</b> via CyberLink
-      PowerDVD or  Corel WinDVD UDH BD?</li> 
+      PowerDVD or Corel WinDVD UHD BD?</li> 
     <li>Do you <b>own discs that you can't play</b> on your computer without VLC - like on
       ChromeOS, SteamOS, Linux, Mac OS, Android, iOS, iPad OS?</li>
     <li>Do you have discs that are <b>actively failing</b> (like Stranger Things box sets) where you need to make a personal backup?</li>
     <li>Did you buy a disc with a <b>digital movie code</b> that didn't work or was later revoked (like what <a href="https://www.theverge.com/2024/2/8/24065940/funimation-shutdown-crunchyroll-digital-library">Funimation did</a>)?</li>
     <li>Do you own a <b>PC disc drive that is out of production</b> - like a PC 4K UHD Blu-ray drive,
       DVD drive, or HD-DVD drive and want to back up your movies before they start to degrade?</li>
-    <li>Do you have movies with <b>explicit content</b> that you'd like to filter - like using Clearplay or Vidangel?</li>
+    <li>Do you have movies with <b>explicit content</b> that you'd like to filter - like using ClearPlay or VidAngel?</li>
     <li>Do you own a movie on disc that is in the <b>public domain</b> or about to enter the public
       domain you'd like to copy?</li>
     <li>Do you <b>need a short clip from a 4K UHD Blu-ray</b> to make content (video essay, documentary, YouTube video)?</li>
   </ul>
 
   <p class="story-email"><a class="button button-primary story-cta" href="mailto:opticalendgame@jayd.ml"><strong>Please email us at opticalendgame@jayd.ml!</strong></a></p>
+
+  <p class="story-file-own">or <a href="{{ '/comment/' | relative_url }}"><strong>File your own comment with the copyright office!</strong></a> File by <strong>DECEMBER 7, 2026</strong>, it only takes 10 minutes!</p>
 
   <p class="story-closing">This will only work if we can get enough compelling
   stories to tell.</p>
@@ -49,6 +51,8 @@ permalink: /
 # GET INVOLVED - How can I help?
 
 The best thing you can do is *email me* if any of the above applies to you.
+
+or [file a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}).
 
 Then, try and recruit your friends! Anyone you can think of, the more the merrier.
 
