@@ -16,8 +16,7 @@ Please email us at [opticalendgame@jayd.ml](mailto:opticalendgame@jayd.ml), or [
 
 ## A - UHD Blu-ray Playback on PC {#claim-a}
 
-Playing 4K UHD Blu-ray discs on PC required specific Intel processors, and was
-entirely broken in 2022 when Intel deprecated SGX. Consumers who bought into the
+Playing 4K UHD Blu-ray discs on PC required specific Intel processors, and stopped working entirely in 2025 when Intel shut down the online SGH service Cyberlink needed. Consumers who bought into the
 4K ecosystem and had legal discs, players, and software were left out in the cold.
 
 Congress allows the Library of Congress to allow circumventing DRM for exactly

@@ -27,9 +27,7 @@ But: there are some very encouraging facts that are new this time around though:
 2. **Public Domain**: The public domain clock is ticking again after the Micky Mouse
    Protection Act froze it for years. This means every year there is more public
    domain content on discs protected by DRM that owners can't lawfully access.
-3. **4K Drives Aren't Made Anymore**: PC drives that can read 4K discs are out
-   of production - LG and Pioneer have called it quits. The number of drives 
-   capable of backing up these discs is going to go down as parts wear out
+3. **4K drives are scarce**: Pioneer and Hitachi-LG have stopped making PC drives that can read 4K discs. What is on sale is old stock.
 4. **Discs are failing**: There are known defective runs of Blu-ray disks out 
    there - the need for backups of failing discs isn't hypothetical.
 
