@@ -10,11 +10,6 @@ description: How to DIY a filing
 Comments are due **Monday, December 7, 2026**, and only takes 10 minutes. Your
 real story is more valuable than any argument I can make.
 
-{: .important }
-If you don't want to, I can file it for you! Email me at 
-[opticalendgame@jayd.ml](mailto:opticalendgame@jayd.ml) ASAP (before Friday),
-and tell me if I should use your name or initials.
-
 ## How to File
 
 1. [Go to the Copyright Office's submission page](https://www.copyright.gov/1201/2027/comment-submission/)
