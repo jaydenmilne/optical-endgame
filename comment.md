@@ -70,6 +70,7 @@ Including pictures the same file is helpful too - of a damaged disc or error.
 - Include address, number, or email. This is public.
 - Don't guess
 
-
+**THE DEADLINE IS TONIGHT, IF YOU TRY AND CONTACT ME I MAY NOT GET BACK IN TIME**
 Sound complicated? Email me [opticalendgame@jayd.ml](mailto:opticalendgame@jayd.ml) or
-ask in the [Discord](https://discord.gg/NYpUMwfUpM).
+ask in the [Discord](https://discord.gg/NYpUMwfUpM). 
+
