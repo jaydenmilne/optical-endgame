@@ -23,7 +23,7 @@ permalink: /
 </div>
 
 <section class="story-request">
-  <p>If any of the following applies to you, <strong>please email us at <a href="mailto:opticalendgame@jayd.ml">opticalendgame@jayd.ml</a></strong></p>
+  <p>If any of the following applies to you, <strong> [file a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}).</strong></p>
 
   <ul>
     <li>Did you ever <b>play Ultra High Definition (UHD) 4K Blu-rays on PC</b> via CyberLink
@@ -40,7 +40,7 @@ permalink: /
     <li>Do you <b>need a short clip from a 4K UHD Blu-ray</b> to make content (video essay, documentary, YouTube video)?</li>
   </ul>
 
-  <p class="story-email"><a class="button button-primary story-cta" href="mailto:opticalendgame@jayd.ml"><strong>Please email us at opticalendgame@jayd.ml!</strong></a></p>
+  <p class="story-email"> [file a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}). </p>
 
   <p class="story-file-own">or <a href="{{ '/comment/' | relative_url }}"><strong>File your own comment with the copyright office!</strong></a> File by <strong>DECEMBER 7, 2026</strong>, it only takes 10 minutes!</p>
 
@@ -49,10 +49,7 @@ permalink: /
 </section>
 
 # GET INVOLVED - How can I help?
-
-The best thing you can do is *email me* if any of the above applies to you.
-
-or [file a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}).
+ [file a comment yourself by Dec 7 - it takes 10 minutes]({{ '/comment/' | relative_url }}).
 
 Then, try and recruit your friends! Anyone you can think of, the more the merrier.
 
